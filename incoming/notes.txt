@@ -1,9 +1,0 @@
-Nowości w wersji 1.5:
-
-- nowa nazwa: Majplejer
-- wznawianie filmów i odcinków od miejsca przerwania
-- wybór dźwięku i napisów
-- numery kanałów i wpisywanie ich na pilocie
-- szybki powrót do poprzedniego kanału (przycisk „Wróć” albo 0 na pilocie)
-- ukrywanie grup, których nie oglądasz
-- edycja zapisanych list (przytrzymaj listę na ekranie startowym)
