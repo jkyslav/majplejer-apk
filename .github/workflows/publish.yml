@@ -18,11 +18,11 @@ jobs:
           set -euo pipefail
           first=$(ls incoming/*.apk.part00)
           name=$(basename "$first" .part00)
-          version=$(echo "$name" | sed -nE 's/^Kanapka-([0-9]+(\.[0-9]+)+)\.apk$/\1/p')
+          version=$(echo "$name" | sed -nE 's/^Majplejer-([0-9]+(\.[0-9]+)+)\.apk$/\1/p')
           test -n "$version"
           cat incoming/"$name".part* > "$name"
           echo "$(tr -d '\r\n ' < incoming/sha256.txt)  $name" | sha256sum -c
-          gh release create "v$version" "$name" --title "Kanapka $version" --notes-file incoming/notes.txt --latest
+          gh release create "v$version" "$name" --title "Majplejer $version" --notes-file incoming/notes.txt --latest
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
           git rm -rq incoming
