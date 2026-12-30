@@ -1,9 +1,0 @@
-Nowości w wersji 1.6:
-
-- nowy wygląd: nazwa listy i data ważności na głównym ekranie
-- listy w menu: przełączanie, dodawanie, edycja, usuwanie i odświeżanie
-- poprzedni kanał, pauza i następny na środku ekranu
-- przewijanie filmów o 10 sekund
-- lista zapamiętana w urządzeniu: szybszy start i działanie przy awarii serwera
-- wyszukiwanie w całej liście
-- data ważności wpisywana ręcznie, gdy dostawca jej nie podaje
