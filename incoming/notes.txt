@@ -1,0 +1,7 @@
+Nowości w wersji 1.7:
+
+- pilot podczas oglądania: prawo i lewo zmieniają kanał, przy filmie przewijają
+- w dół: dźwięk, napisy, obraz i pozostałe opcje
+- w górę: lista kanałów na tle obrazu, OK włącza wybrany
+- na telefonie ta sama lista pod przyciskiem „Kanały”
+- wybór kilku grup naraz, zapamiętany osobno dla każdej listy
