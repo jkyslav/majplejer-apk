@@ -1,0 +1,5 @@
+Poprawki w wersji 1.8:
+
+- lista kanałów na tle obrazu nie znika przy szybkim przewijaniu
+- OK na ikonie „Kanały” otwiera listę, zamiast zaznaczać pauzę
+- wyraźniejsze zaznaczenie na liście, CH+ i CH- przeskakują o 8 kanałów
