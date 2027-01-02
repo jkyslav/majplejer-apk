@@ -1,0 +1,1 @@
+Poprawka: przy bardzo dużych listach z wieloma kategoriami program mógł się zamknąć w trakcie wczytywania. Już się nie zamyka – pasek grup pokazuje pierwsze kategorie, a resztę znajdziesz pod „Więcej grup…”.
